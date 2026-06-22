@@ -17,3 +17,20 @@ protected $except = [
     'api/webhooks/ts',
 ];
 ```
+
+## Delivery Envelope
+
+Every webhook delivery wraps your event data in a standard envelope:
+
+```json
+{
+  "event": "tournament.completed",
+  "timestamp": "2026-06-22T10:00:00Z",
+  "deliveryId": "dlv_...",
+  "subscriptionId": "sub_...",
+  "aggregateId": "uuid-of-the-resource",
+  "aggregateType": "tournament",
+  "attemptNumber": 1,
+  "data": { ... }
+}
+```

@@ -1,11 +1,17 @@
 {
   "event": "participant.approved",
-  "timestamp": "2026-07-02T10:00:00.000Z",
+  "timestamp": "2026-06-16T11:00:00Z",
+  "deliveryId": "dlv_f6a7b8c9-d0e1-2345-fabc-456789012345",
+  "subscriptionId": "sub_1234567890abcdef",
+  "aggregateId": "par_newparticipant",
+  "aggregateType": "participant",
+  "attemptNumber": 1,
   "data": {
-    "id": "reg_01hwabcdef",
-    "tournament_id": "t_01hw9x3k2p",
-    "participant": { "type": "team", "id": "team_01hw8abc99", "name": "Apex Predators" },
-    "approved_by": "user_01hw1abc23",
-    "approved_at": "2026-07-02T10:00:00.000Z"
+    "id": "par_newparticipant",
+    "tournamentId": "trn_0987654321fedcba",
+    "name": "Team Nexus",
+    "status": "accepted",
+    "approvedAt": "2026-06-16T11:00:00Z",
+    "approvedBy": "usr_organizer456"
   }
 }

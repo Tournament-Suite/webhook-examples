@@ -1,15 +1,39 @@
 {
   "event": "match.completed",
-  "timestamp": "2026-07-15T15:52:00.000Z",
+  "timestamp": "2026-06-22T16:45:00Z",
+  "deliveryId": "dlv_c3d4e5f6-a7b8-9012-cdef-123456789012",
+  "subscriptionId": "sub_1234567890abcdef",
+  "aggregateId": "mtch_match789xyz",
+  "aggregateType": "match",
+  "attemptNumber": 1,
   "data": {
-    "id": "m_01hw9y1abc",
-    "tournament_id": "t_01hw9x3k2p",
-    "round": 1,
-    "winner": { "type": "team", "id": "team_01hw8abc99", "name": "Apex Predators" },
-    "scores": [
-      { "participant_id": "team_01hw8abc99", "score": 16 },
-      { "participant_id": "team_01hw8xyz11", "score": 9 }
+    "id": "mtch_match789xyz",
+    "tournamentId": "trn_0987654321fedcba",
+    "stageId": "stg_grand_final",
+    "number": 42,
+    "status": "completed",
+    "format": "bo3",
+    "bestOf": 3,
+    "opponents": [
+      {
+        "number": 1,
+        "participantId": "par_winner123",
+        "score": 2,
+        "result": "win",
+        "winner": true,
+        "forfeit": false
+      },
+      {
+        "number": 2,
+        "participantId": "par_loser456",
+        "score": 1,
+        "result": "loss",
+        "winner": false,
+        "forfeit": false
+      }
     ],
-    "completed_at": "2026-07-15T15:52:00.000Z"
+    "winnerId": "par_winner123",
+    "scheduledAt": "2026-06-22T16:00:00Z",
+    "playedAt": "2026-06-22T16:05:00Z"
   }
 }

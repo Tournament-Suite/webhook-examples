@@ -59,3 +59,41 @@ const payload = parseWebhook(rawBody, headers, process.env.TS_WEBHOOK_SECRET!);
 ```
 
 → [sdk-js](https://github.com/Tournament-Suite/sdk-js)
+
+## Delivery Envelope
+
+Every webhook delivery wraps your event data in a standard envelope:
+
+```json
+{
+  "event": "tournament.completed",
+  "timestamp": "2026-06-22T10:00:00Z",
+  "deliveryId": "dlv_...",
+  "subscriptionId": "sub_...",
+  "aggregateId": "uuid-of-the-resource",
+  "aggregateType": "tournament",
+  "attemptNumber": 1,
+  "data": { ... }
+}
+```
+
+### Headers sent with every delivery
+
+| Header | Description |
+|--------|-------------|
+| `X-TS-Signature` | HMAC-SHA256 of `timestamp.body` |
+| `X-TS-Timestamp` | Unix timestamp in seconds |
+| `X-TS-Event` | Event type (e.g. `tournament.completed`) |
+| `X-TS-Delivery` | Unique delivery ID |
+
+### Circuit Breaker
+
+Tournament Suite uses a circuit breaker to protect against repeatedly failing endpoints:
+
+| State | Description |
+|-------|-------------|
+| `CLOSED` | Normal — deliveries sent |
+| `OPEN` | Endpoint failing — deliveries paused |
+| `HALF_OPEN` | Probe delivery sent — if successful, returns to CLOSED |
+
+The circuit opens after `consecutiveFailures` exceeds the configured threshold.

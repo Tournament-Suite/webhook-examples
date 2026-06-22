@@ -1,17 +1,26 @@
 {
   "event": "tournament.completed",
-  "timestamp": "2026-07-15T22:30:00.000Z",
+  "timestamp": "2026-06-22T18:30:00Z",
+  "deliveryId": "dlv_a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "subscriptionId": "sub_1234567890abcdef",
+  "aggregateId": "trn_0987654321fedcba",
+  "aggregateType": "tournament",
+  "attemptNumber": 1,
   "data": {
-    "id": "t_01hw9x3k2p",
-    "name": "Summer Invitational 2026",
-    "game": "cs2",
-    "project_id": "proj_01hw5r2abc",
+    "id": "trn_0987654321fedcba",
+    "name": "Summer CS2 Championship 2026",
+    "slug": "summer-cs2-championship-2026",
     "status": "completed",
-    "winner": {
-      "type": "team",
-      "id": "team_01hw8abc99",
-      "name": "Apex Predators"
-    },
-    "completed_at": "2026-07-15T22:30:00.000Z"
+    "format": "double_elimination",
+    "type": "team",
+    "participantCount": 16,
+    "winnerId": "par_winner123",
+    "winnerName": "Team Nexus",
+    "prizePool": 5000,
+    "currency": "USD",
+    "completedAt": "2026-06-22T18:30:00Z",
+    "organizerId": "usr_organizer456",
+    "projectId": "prj_abc123",
+    "disciplineId": "dsc_cs2"
   }
 }

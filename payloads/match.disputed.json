@@ -1,12 +1,18 @@
 {
   "event": "match.disputed",
-  "timestamp": "2026-07-15T16:00:00.000Z",
+  "timestamp": "2026-07-15T16:00:00Z",
+  "deliveryId": "dlv_h8i9j0k1-l2m3-4567-nopq-678901234567",
+  "subscriptionId": "sub_1234567890abcdef",
+  "aggregateId": "mtch_01hw9y1abc",
+  "aggregateType": "match",
+  "attemptNumber": 1,
   "data": {
-    "id": "m_01hw9y1abc",
-    "tournament_id": "t_01hw9x3k2p",
-    "disputed_by": { "type": "team", "id": "team_01hw8xyz11", "name": "Storm Riders" },
-    "reason": "Server crash at 14-9 — requesting replay of last map.",
-    "screenshot_url": "https://cdn.gamertd.com/disputes/m_01hw9y1abc.png",
-    "disputed_at": "2026-07-15T16:00:00.000Z"
+    "id": "mtch_01hw9y1abc",
+    "tournamentId": "trn_01hw9x3k2p",
+    "status": "disputed",
+    "disputeReason": "Server crash at 14-9 — requesting replay of last map.",
+    "reportedByParticipantId": "par_01hw8xyz11",
+    "screenshotUrl": "https://cdn.tournamentsuite.com/disputes/mtch_01hw9y1abc.png",
+    "disputedAt": "2026-07-15T16:00:00Z"
   }
 }

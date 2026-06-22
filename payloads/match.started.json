@@ -1,16 +1,21 @@
 {
   "event": "match.started",
-  "timestamp": "2026-07-15T15:02:00.000Z",
+  "timestamp": "2026-06-22T16:05:00Z",
+  "deliveryId": "dlv_d4e5f6a7-b8c9-0123-defa-234567890123",
+  "subscriptionId": "sub_1234567890abcdef",
+  "aggregateId": "mtch_match789xyz",
+  "aggregateType": "match",
+  "attemptNumber": 1,
   "data": {
-    "id": "m_01hw9y1abc",
-    "tournament_id": "t_01hw9x3k2p",
-    "round": 1,
-    "participants": [
-      { "type": "team", "id": "team_01hw8abc99", "name": "Apex Predators" },
-      { "type": "team", "id": "team_01hw8xyz11", "name": "Storm Riders" }
+    "id": "mtch_match789xyz",
+    "tournamentId": "trn_0987654321fedcba",
+    "status": "ongoing",
+    "format": "bo3",
+    "bestOf": 3,
+    "opponents": [
+      { "number": 1, "participantId": "par_winner123" },
+      { "number": 2, "participantId": "par_loser456" }
     ],
-    "server_ip": "185.234.10.45",
-    "server_port": 27015,
-    "started_at": "2026-07-15T15:02:00.000Z"
+    "scheduledAt": "2026-06-22T16:00:00Z"
   }
 }

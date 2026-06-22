@@ -1,14 +1,21 @@
 {
   "event": "payout.processed",
-  "timestamp": "2026-07-16T10:00:00.000Z",
+  "timestamp": "2026-06-23T10:00:00Z",
+  "deliveryId": "dlv_g7h8i9j0-k1l2-3456-mnop-567890123456",
+  "subscriptionId": "sub_1234567890abcdef",
+  "aggregateId": "pay_payout001",
+  "aggregateType": "payout",
+  "attemptNumber": 1,
   "data": {
-    "id": "payout_01hwpay002",
-    "tournament_id": "t_01hw9x3k2p",
-    "recipient": { "type": "team", "id": "team_01hw8abc99", "name": "Apex Predators" },
-    "amount": 3000.00,
+    "id": "pay_payout001",
+    "userId": "usr_winner001",
+    "tournamentId": "trn_0987654321fedcba",
+    "amount": 2500,
     "currency": "USD",
+    "status": "processed",
+    "method": "stripe_connect",
+    "processedAt": "2026-06-23T10:00:00Z",
     "placement": 1,
-    "stripe_transfer_id": "tr_3PabcXYZ67890",
-    "processed_at": "2026-07-16T10:00:00.000Z"
+    "prizePool": 5000
   }
 }
