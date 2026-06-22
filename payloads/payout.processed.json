@@ -1,0 +1,14 @@
+{
+  "event": "payout.processed",
+  "timestamp": "2026-07-16T10:00:00.000Z",
+  "data": {
+    "id": "payout_01hwpay002",
+    "tournament_id": "t_01hw9x3k2p",
+    "recipient": { "type": "team", "id": "team_01hw8abc99", "name": "Apex Predators" },
+    "amount": 3000.00,
+    "currency": "USD",
+    "placement": 1,
+    "stripe_transfer_id": "tr_3PabcXYZ67890",
+    "processed_at": "2026-07-16T10:00:00.000Z"
+  }
+}

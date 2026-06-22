@@ -1,0 +1,18 @@
+{
+  "event": "tournament.created",
+  "timestamp": "2026-06-22T10:00:00.000Z",
+  "data": {
+    "id": "t_01hw9x3k2p",
+    "name": "Summer Invitational 2026",
+    "game": "cs2",
+    "project_id": "proj_01hw5r2abc",
+    "format": "single_elimination",
+    "max_participants": 32,
+    "prize_pool": 5000,
+    "currency": "USD",
+    "registration_opens_at": "2026-07-01T00:00:00.000Z",
+    "starts_at": "2026-07-15T14:00:00.000Z",
+    "created_by": "user_01hw1abc23",
+    "created_at": "2026-06-22T10:00:00.000Z"
+  }
+}

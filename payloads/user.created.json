@@ -1,0 +1,12 @@
+{
+  "event": "user.created",
+  "timestamp": "2026-06-22T10:00:00.000Z",
+  "data": {
+    "id": "user_01hw1abc23",
+    "username": "apex_hawk",
+    "email": "hawk@example.com",
+    "country": "US",
+    "project_id": "proj_01hw5r2abc",
+    "created_at": "2026-06-22T10:00:00.000Z"
+  }
+}

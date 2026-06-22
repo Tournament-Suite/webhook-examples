@@ -1,0 +1,11 @@
+{
+  "event": "registration.full",
+  "timestamp": "2026-07-08T14:22:00.000Z",
+  "data": {
+    "tournament_id": "t_01hw9x3k2p",
+    "tournament_name": "Summer Invitational 2026",
+    "registered_count": 64,
+    "max_participants": 64,
+    "filled_at": "2026-07-08T14:22:00.000Z"
+  }
+}

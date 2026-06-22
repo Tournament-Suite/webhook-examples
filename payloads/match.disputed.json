@@ -1,0 +1,12 @@
+{
+  "event": "match.disputed",
+  "timestamp": "2026-07-15T16:00:00.000Z",
+  "data": {
+    "id": "m_01hw9y1abc",
+    "tournament_id": "t_01hw9x3k2p",
+    "disputed_by": { "type": "team", "id": "team_01hw8xyz11", "name": "Storm Riders" },
+    "reason": "Server crash at 14-9 — requesting replay of last map.",
+    "screenshot_url": "https://cdn.gamertd.com/disputes/m_01hw9y1abc.png",
+    "disputed_at": "2026-07-15T16:00:00.000Z"
+  }
+}

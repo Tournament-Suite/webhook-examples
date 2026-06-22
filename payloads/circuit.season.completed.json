@@ -1,0 +1,15 @@
+{
+  "event": "circuit.season.completed",
+  "timestamp": "2026-09-30T22:00:00.000Z",
+  "data": {
+    "circuit_id": "circuit_01hwcirc1",
+    "season_id": "season_01hwseas1",
+    "season_number": 1,
+    "name": "Pro Circuit 2026 — Season 1",
+    "standings": [
+      { "rank": 1, "participant_id": "team_01hw8abc99", "name": "Apex Predators", "points": 1200 },
+      { "rank": 2, "participant_id": "team_01hw8def44", "name": "Iron Wolves", "points": 950 }
+    ],
+    "completed_at": "2026-09-30T22:00:00.000Z"
+  }
+}

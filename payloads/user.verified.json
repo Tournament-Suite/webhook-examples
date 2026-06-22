@@ -1,0 +1,10 @@
+{
+  "event": "user.verified",
+  "timestamp": "2026-06-22T10:15:00.000Z",
+  "data": {
+    "id": "user_01hw1abc23",
+    "username": "apex_hawk",
+    "email": "hawk@example.com",
+    "verified_at": "2026-06-22T10:15:00.000Z"
+  }
+}

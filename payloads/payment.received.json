@@ -1,0 +1,15 @@
+{
+  "event": "payment.received",
+  "timestamp": "2026-07-02T09:16:00.000Z",
+  "data": {
+    "id": "pay_01hwpay001",
+    "tournament_id": "t_01hw9x3k2p",
+    "user_id": "user_01hw1abc23",
+    "amount": 25.00,
+    "currency": "USD",
+    "description": "Tournament entry fee — Summer Invitational 2026",
+    "payment_method": "card",
+    "stripe_payment_intent_id": "pi_3PabcXYZ12345",
+    "received_at": "2026-07-02T09:16:00.000Z"
+  }
+}

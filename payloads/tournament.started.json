@@ -1,0 +1,13 @@
+{
+  "event": "tournament.started",
+  "timestamp": "2026-07-15T14:00:00.000Z",
+  "data": {
+    "id": "t_01hw9x3k2p",
+    "name": "Summer Invitational 2026",
+    "game": "cs2",
+    "project_id": "proj_01hw5r2abc",
+    "status": "in_progress",
+    "participant_count": 32,
+    "started_at": "2026-07-15T14:00:00.000Z"
+  }
+}

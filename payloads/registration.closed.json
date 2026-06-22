@@ -1,0 +1,11 @@
+{
+  "event": "registration.closed",
+  "timestamp": "2026-07-12T23:59:59.000Z",
+  "data": {
+    "tournament_id": "t_01hw9x3k2p",
+    "tournament_name": "Summer Invitational 2026",
+    "registered_count": 58,
+    "max_participants": 64,
+    "closed_at": "2026-07-12T23:59:59.000Z"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "event": "participant.checked_in",
+  "timestamp": "2026-07-15T13:45:00.000Z",
+  "data": {
+    "id": "reg_01hwabcdef",
+    "tournament_id": "t_01hw9x3k2p",
+    "participant": { "type": "team", "id": "team_01hw8abc99", "name": "Apex Predators" },
+    "checked_in_at": "2026-07-15T13:45:00.000Z"
+  }
+}

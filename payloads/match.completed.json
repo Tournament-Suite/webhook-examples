@@ -1,0 +1,15 @@
+{
+  "event": "match.completed",
+  "timestamp": "2026-07-15T15:52:00.000Z",
+  "data": {
+    "id": "m_01hw9y1abc",
+    "tournament_id": "t_01hw9x3k2p",
+    "round": 1,
+    "winner": { "type": "team", "id": "team_01hw8abc99", "name": "Apex Predators" },
+    "scores": [
+      { "participant_id": "team_01hw8abc99", "score": 16 },
+      { "participant_id": "team_01hw8xyz11", "score": 9 }
+    ],
+    "completed_at": "2026-07-15T15:52:00.000Z"
+  }
+}

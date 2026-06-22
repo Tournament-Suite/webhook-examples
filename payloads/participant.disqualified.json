@@ -1,0 +1,12 @@
+{
+  "event": "participant.disqualified",
+  "timestamp": "2026-07-15T17:00:00.000Z",
+  "data": {
+    "id": "reg_01hwabcdef",
+    "tournament_id": "t_01hw9x3k2p",
+    "participant": { "type": "team", "id": "team_01hw8abc99", "name": "Apex Predators" },
+    "reason": "cheating_detected",
+    "disqualified_by": "user_01hw1abc23",
+    "disqualified_at": "2026-07-15T17:00:00.000Z"
+  }
+}

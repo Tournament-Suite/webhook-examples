@@ -1,0 +1,16 @@
+{
+  "event": "match.created",
+  "timestamp": "2026-07-15T14:05:00.000Z",
+  "data": {
+    "id": "m_01hw9y1abc",
+    "tournament_id": "t_01hw9x3k2p",
+    "round": 1,
+    "round_name": "Round of 32",
+    "participants": [
+      { "type": "team", "id": "team_01hw8abc99", "name": "Apex Predators" },
+      { "type": "team", "id": "team_01hw8xyz11", "name": "Storm Riders" }
+    ],
+    "scheduled_at": "2026-07-15T15:00:00.000Z",
+    "created_at": "2026-07-15T14:05:00.000Z"
+  }
+}

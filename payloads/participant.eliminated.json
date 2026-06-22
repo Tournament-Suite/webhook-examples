@@ -1,0 +1,12 @@
+{
+  "event": "participant.eliminated",
+  "timestamp": "2026-07-15T16:10:00.000Z",
+  "data": {
+    "id": "reg_01hwabcxyz",
+    "tournament_id": "t_01hw9x3k2p",
+    "participant": { "type": "team", "id": "team_01hw8xyz11", "name": "Storm Riders" },
+    "eliminated_in_round": 1,
+    "eliminated_by": { "type": "team", "id": "team_01hw8abc99", "name": "Apex Predators" },
+    "eliminated_at": "2026-07-15T16:10:00.000Z"
+  }
+}

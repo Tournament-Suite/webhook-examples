@@ -1,0 +1,12 @@
+{
+  "event": "circuit.season.started",
+  "timestamp": "2026-07-15T14:00:00.000Z",
+  "data": {
+    "circuit_id": "circuit_01hwcirc1",
+    "season_id": "season_01hwseas1",
+    "season_number": 1,
+    "name": "Pro Circuit 2026 — Season 1",
+    "tournament_count": 4,
+    "started_at": "2026-07-15T14:00:00.000Z"
+  }
+}

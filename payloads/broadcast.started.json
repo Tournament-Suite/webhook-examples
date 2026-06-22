@@ -1,0 +1,12 @@
+{
+  "event": "broadcast.started",
+  "timestamp": "2026-07-15T14:00:00.000Z",
+  "data": {
+    "id": "bcast_01hwbcast1",
+    "tournament_id": "t_01hw9x3k2p",
+    "title": "Summer Invitational 2026 — Live",
+    "platform": "twitch",
+    "stream_url": "https://twitch.tv/tournamentsuite",
+    "started_at": "2026-07-15T14:00:00.000Z"
+  }
+}

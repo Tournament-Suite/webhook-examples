@@ -1,0 +1,13 @@
+{
+  "event": "user.suspended",
+  "timestamp": "2026-06-22T14:00:00.000Z",
+  "data": {
+    "id": "user_01hw9zzz99",
+    "username": "bad_actor",
+    "email": "bad@example.com",
+    "reason": "cheating",
+    "suspended_by": "user_01hw1abc23",
+    "suspended_until": null,
+    "suspended_at": "2026-06-22T14:00:00.000Z"
+  }
+}

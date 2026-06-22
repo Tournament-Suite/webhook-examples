@@ -1,0 +1,13 @@
+{
+  "event": "match.rescheduled",
+  "timestamp": "2026-07-14T12:00:00.000Z",
+  "data": {
+    "id": "m_01hw9y1abc",
+    "tournament_id": "t_01hw9x3k2p",
+    "previous_scheduled_at": "2026-07-15T15:00:00.000Z",
+    "new_scheduled_at": "2026-07-16T15:00:00.000Z",
+    "reason": "player_unavailability",
+    "rescheduled_by": "user_01hw1abc23",
+    "rescheduled_at": "2026-07-14T12:00:00.000Z"
+  }
+}

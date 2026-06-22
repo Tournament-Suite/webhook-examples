@@ -1,0 +1,13 @@
+{
+  "event": "broadcast.ended",
+  "timestamp": "2026-07-15T22:35:00.000Z",
+  "data": {
+    "id": "bcast_01hwbcast1",
+    "tournament_id": "t_01hw9x3k2p",
+    "platform": "twitch",
+    "stream_url": "https://twitch.tv/tournamentsuite",
+    "peak_viewers": 4820,
+    "duration_seconds": 30900,
+    "ended_at": "2026-07-15T22:35:00.000Z"
+  }
+}

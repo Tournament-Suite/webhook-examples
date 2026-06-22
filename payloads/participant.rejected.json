@@ -1,0 +1,12 @@
+{
+  "event": "participant.rejected",
+  "timestamp": "2026-07-02T10:05:00.000Z",
+  "data": {
+    "id": "reg_01hwabcxyz",
+    "tournament_id": "t_01hw9x3k2p",
+    "participant": { "type": "team", "id": "team_01hw8zzz00", "name": "Ghost Squad" },
+    "reason": "roster_incomplete",
+    "rejected_by": "user_01hw1abc23",
+    "rejected_at": "2026-07-02T10:05:00.000Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "event": "payout.failed",
+  "timestamp": "2026-07-16T10:05:00.000Z",
+  "data": {
+    "id": "payout_01hwpay003",
+    "tournament_id": "t_01hw9x3k2p",
+    "recipient": { "type": "team", "id": "team_01hw8def44", "name": "Iron Wolves" },
+    "amount": 1500.00,
+    "currency": "USD",
+    "placement": 2,
+    "error_code": "insufficient_funds",
+    "error_message": "The connected Stripe account has insufficient funds.",
+    "failed_at": "2026-07-16T10:05:00.000Z"
+  }
+}

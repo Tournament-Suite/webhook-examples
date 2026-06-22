@@ -1,0 +1,12 @@
+{
+  "event": "match.forfeited",
+  "timestamp": "2026-07-15T15:30:00.000Z",
+  "data": {
+    "id": "m_01hw9y1abc",
+    "tournament_id": "t_01hw9x3k2p",
+    "forfeiting_participant": { "type": "team", "id": "team_01hw8xyz11", "name": "Storm Riders" },
+    "winning_participant": { "type": "team", "id": "team_01hw8abc99", "name": "Apex Predators" },
+    "reason": "no_show",
+    "forfeited_at": "2026-07-15T15:30:00.000Z"
+  }
+}

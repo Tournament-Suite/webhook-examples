@@ -1,0 +1,15 @@
+{
+  "event": "circuit.created",
+  "timestamp": "2026-06-01T08:00:00.000Z",
+  "data": {
+    "id": "circuit_01hwcirc1",
+    "name": "Pro Circuit 2026",
+    "game": "cs2",
+    "project_id": "proj_01hw5r2abc",
+    "seasons_planned": 3,
+    "prize_pool_total": 50000,
+    "currency": "USD",
+    "created_by": "user_01hw1abc23",
+    "created_at": "2026-06-01T08:00:00.000Z"
+  }
+}

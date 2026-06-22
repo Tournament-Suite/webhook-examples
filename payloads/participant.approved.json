@@ -1,0 +1,11 @@
+{
+  "event": "participant.approved",
+  "timestamp": "2026-07-02T10:00:00.000Z",
+  "data": {
+    "id": "reg_01hwabcdef",
+    "tournament_id": "t_01hw9x3k2p",
+    "participant": { "type": "team", "id": "team_01hw8abc99", "name": "Apex Predators" },
+    "approved_by": "user_01hw1abc23",
+    "approved_at": "2026-07-02T10:00:00.000Z"
+  }
+}
