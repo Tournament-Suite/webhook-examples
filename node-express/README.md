@@ -22,8 +22,8 @@ Every webhook delivery wraps your event data in a standard envelope:
 {
   "event": "tournament.completed",
   "timestamp": "2026-06-22T10:00:00Z",
-  "deliveryId": "dlv_...",
-  "subscriptionId": "sub_...",
+  "deliveryId": "uuid",
+  "subscriptionId": "uuid",
   "aggregateId": "uuid-of-the-resource",
   "aggregateType": "tournament",
   "attemptNumber": 1,

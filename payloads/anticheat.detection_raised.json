@@ -1,0 +1,17 @@
+{
+  "event": "anticheat.detection_raised",
+  "data": {
+    "sessionId": "c2a4e6f8-1b3d-4f5a-8c7e-9d0b1a2c3e4f",
+    "detectionId": "b92e4d6f-8a01-4c3b-8d7e-4f6a8b0c2d3e",
+    "projectId": "7f2b8c11-0a7e-4c39-8f05-6b1d2e3f4a55",
+    "matchId": "5e0c7d92-8b1f-4a6d-b3c4-91f2a7e6d308",
+    "clientId": "d04f6b8a-2c1e-4d5f-9a0b-6c8d0e2f4a61",
+    "game": "cs2",
+    "rule": "example.rule",
+    "severity": 3,
+    "detectedAt": "2027-06-20T14:20:00.000Z",
+    "payload": {},
+    "evidenceIds": [],
+    "source": "client_agent"
+  }
+}

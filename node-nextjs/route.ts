@@ -56,12 +56,12 @@ export async function POST(req: NextRequest) {
   return new NextResponse(null, { status: 200 });
 }
 
-async function handleTournamentCompleted(data: { tournamentId: string; winnerName: string }) {
-  console.log('Tournament completed:', data.tournamentId, 'Winner:', data.winnerName);
+async function handleTournamentCompleted(data: { tournamentId: string; winnerId: string | null }) {
+  console.log('Tournament completed:', data.tournamentId, 'Winner:', data.winnerId);
   // e.g. update your database, send notifications
 }
 
-async function handleMatchCompleted(data: { matchId: string; winnerId: string }) {
+async function handleMatchCompleted(data: { matchId: string; winnerId: string | null }) {
   console.log('Match completed:', data.matchId, 'Winner:', data.winnerId);
 }
 

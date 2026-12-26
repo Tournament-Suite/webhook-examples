@@ -38,7 +38,7 @@ Tournament Suite → POST https://your-server.com/webhooks/ts
 
 ## Sample Payloads
 
-Sample JSON payloads for all 32 event types are in [`payloads/`](payloads/).
+Sample JSON payloads for all 20 event types are in [`payloads/`](payloads/).
 
 ## Event Catalog
 
@@ -68,8 +68,8 @@ Every webhook delivery wraps your event data in a standard envelope:
 {
   "event": "tournament.completed",
   "timestamp": "2026-06-22T10:00:00Z",
-  "deliveryId": "dlv_...",
-  "subscriptionId": "sub_...",
+  "deliveryId": "uuid",
+  "subscriptionId": "uuid",
   "aggregateId": "uuid-of-the-resource",
   "aggregateType": "tournament",
   "attemptNumber": 1,
@@ -81,19 +81,15 @@ Every webhook delivery wraps your event data in a standard envelope:
 
 | Header | Description |
 |--------|-------------|
-| `X-TS-Signature` | HMAC-SHA256 of `timestamp.body` |
+| `X-TS-Signature` | `sha256=` + HMAC-SHA256 hex of `timestamp.body` |
 | `X-TS-Timestamp` | Unix timestamp in seconds |
 | `X-TS-Event` | Event type (e.g. `tournament.completed`) |
 | `X-TS-Delivery` | Unique delivery ID |
 
-### Circuit Breaker
+### Retries
 
-Tournament Suite uses a circuit breaker to protect against repeatedly failing endpoints:
+Every status from 200 to 299 counts as received. Otherwise the event is sent again, up to 12 attempts within about 14 and a half hours. `deliveryId` stays the same, so store it to skip repeats.
 
-| State | Description |
-|-------|-------------|
-| `CLOSED` | Normal — deliveries sent |
-| `OPEN` | Endpoint failing — deliveries paused |
-| `HALF_OPEN` | Probe delivery sent — if successful, returns to CLOSED |
+### Anti-cheat events
 
-The circuit opens after `consecutiveFailures` exceeds the configured threshold.
+`anticheat.*` events have other headers, another secret and only `event` and `data` in the body: see [WEBHOOK_EVENTS.md](https://github.com/Tournament-Suite/api-docs/blob/main/WEBHOOK_EVENTS.md#anti-cheat-events). The handlers here check the other events.

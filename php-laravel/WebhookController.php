@@ -42,7 +42,6 @@ class TournamentSuiteWebhookController extends Controller
             'match.completed'      => $this->handleMatchCompleted($data),
             'match.started'        => $this->handleMatchStarted($data),
             'participant.registered' => $this->handleParticipantRegistered($data),
-            'payout.processed'     => $this->handlePayoutProcessed($data),
             default                => Log::info("Unhandled TS webhook event: {$eventType}"),
         };
 
@@ -66,7 +65,7 @@ class TournamentSuiteWebhookController extends Controller
     {
         Log::info('Tournament completed', [
             'tournamentId' => $data['tournamentId'] ?? null,
-            'winner'       => $data['winnerName'] ?? null,
+            'winner'       => $data['winnerId'] ?? null,
         ]);
         // e.g. dispatch a job, update your database
     }
@@ -84,10 +83,5 @@ class TournamentSuiteWebhookController extends Controller
     private function handleParticipantRegistered(array $data): void
     {
         Log::info('Participant registered', ['tournamentId' => $data['tournamentId'] ?? null]);
-    }
-
-    private function handlePayoutProcessed(array $data): void
-    {
-        Log::info('Payout processed', ['participantId' => $data['participantId'] ?? null]);
     }
 }

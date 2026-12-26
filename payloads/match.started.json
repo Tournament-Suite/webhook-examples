@@ -1,21 +1,26 @@
 {
   "event": "match.started",
-  "timestamp": "2026-06-22T16:05:00Z",
-  "deliveryId": "dlv_d4e5f6a7-b8c9-0123-defa-234567890123",
-  "subscriptionId": "sub_1234567890abcdef",
-  "aggregateId": "mtch_match789xyz",
+  "timestamp": "2027-06-20T14:02:11.482Z",
+  "aggregateId": "5e0c7d92-8b1f-4a6d-b3c4-91f2a7e6d308",
   "aggregateType": "match",
-  "attemptNumber": 1,
   "data": {
-    "id": "mtch_match789xyz",
-    "tournamentId": "trn_0987654321fedcba",
-    "status": "ongoing",
-    "format": "bo3",
-    "bestOf": 3,
-    "opponents": [
-      { "number": 1, "participantId": "par_winner123" },
-      { "number": 2, "participantId": "par_loser456" }
-    ],
-    "scheduledAt": "2026-06-22T16:00:00Z"
-  }
+    "matchId": "5e0c7d92-8b1f-4a6d-b3c4-91f2a7e6d308",
+    "tournamentId": "1c6f9a3e-52f4-4c0b-9a57-0d9f6d1e7a10",
+    "projectId": "7f2b8c11-0a7e-4c39-8f05-6b1d2e3f4a55",
+    "stageId": "c2a4e6f8-1b3d-4f5a-8c7e-9d0b1a2c3e4f",
+    "round": 1,
+    "position": 1,
+    "status": "in_progress",
+    "participant1Id": "a81d3c5e-7f90-4b2a-9c6d-3e5f7a9b1c2d",
+    "participant2Id": "b92e4d6f-8a01-4c3b-8d7e-4f6a8b0c2d3e",
+    "participant1Score": null,
+    "participant2Score": null,
+    "winnerId": null,
+    "scheduledAt": "2027-06-20T14:00:00+00:00",
+    "startedAt": "2027-06-20T14:02:11+00:00",
+    "completedAt": null
+  },
+  "deliveryId": "3b0f6b52-7f0c-4a57-9a52-0f0a1f7f3f11",
+  "subscriptionId": "8d5f0c1e-4f0a-4d53-9b57-2f3f1c1f6a10",
+  "attemptNumber": 1
 }

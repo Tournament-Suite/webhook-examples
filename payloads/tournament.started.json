@@ -1,13 +1,23 @@
 {
   "event": "tournament.started",
-  "timestamp": "2026-07-15T14:00:00.000Z",
+  "timestamp": "2027-06-20T14:02:11.482Z",
+  "aggregateId": "1c6f9a3e-52f4-4c0b-9a57-0d9f6d1e7a10",
+  "aggregateType": "tournament",
   "data": {
-    "id": "t_01hw9x3k2p",
-    "name": "Summer Invitational 2026",
+    "tournamentId": "1c6f9a3e-52f4-4c0b-9a57-0d9f6d1e7a10",
+    "projectId": "7f2b8c11-0a7e-4c39-8f05-6b1d2e3f4a55",
+    "name": "Summer Championship",
+    "slug": "summer-championship",
     "game": "cs2",
-    "project_id": "proj_01hw5r2abc",
+    "format": "single_elimination",
     "status": "in_progress",
-    "participant_count": 32,
-    "started_at": "2026-07-15T14:00:00.000Z"
-  }
+    "maxParticipants": 16,
+    "startsAt": "2027-06-20T12:00:00+00:00",
+    "endsAt": "2027-06-21T20:00:00+00:00",
+    "registrationDeadline": "2027-06-19T23:59:00+00:00",
+    "winnerId": null
+  },
+  "deliveryId": "3b0f6b52-7f0c-4a57-9a52-0f0a1f7f3f11",
+  "subscriptionId": "8d5f0c1e-4f0a-4d53-9b57-2f3f1c1f6a10",
+  "attemptNumber": 1
 }

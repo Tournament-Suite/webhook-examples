@@ -53,7 +53,7 @@ app.post('/webhooks/ts', (req, res) => {
   // Handle events
   switch (event.event) {
     case 'tournament.completed':
-      console.log('Tournament completed:', event.data.tournamentId, 'Winner:', event.data.winnerName);
+      console.log('Tournament completed:', event.data.tournamentId, 'Winner:', event.data.winnerId);
       break;
 
     case 'match.started':
@@ -66,10 +66,6 @@ app.post('/webhooks/ts', (req, res) => {
 
     case 'participant.registered':
       console.log('New registration:', event.data.teamName, 'for', event.data.tournamentId);
-      break;
-
-    case 'payout.processed':
-      console.log('Payout processed for participant:', event.data.participantId);
       break;
 
     default:

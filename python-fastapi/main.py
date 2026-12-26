@@ -41,7 +41,6 @@ async def handle_webhook(
         "tournament.completed": handle_tournament_completed,
         "match.completed": handle_match_completed,
         "participant.registered": handle_participant_registered,
-        "payout.processed": handle_payout_processed,
     }
 
     handler = handlers.get(event_type)
@@ -54,7 +53,7 @@ async def handle_webhook(
 
 
 async def handle_tournament_completed(data: dict):
-    print(f"Tournament completed: {data.get('tournamentId')} Winner: {data.get('winnerName')}")
+    print(f"Tournament completed: {data.get('tournamentId')} Winner: {data.get('winnerId')}")
 
 
 async def handle_match_completed(data: dict):
@@ -64,6 +63,3 @@ async def handle_match_completed(data: dict):
 async def handle_participant_registered(data: dict):
     print(f"New registration: {data.get('teamName')} for {data.get('tournamentId')}")
 
-
-async def handle_payout_processed(data: dict):
-    print(f"Payout processed: {data.get('participantId')}")
