@@ -9,7 +9,6 @@ if (!WEBHOOK_SECRET) {
   throw new Error('TS_WEBHOOK_SECRET environment variable is required');
 }
 
-// Use raw body for signature verification
 app.use('/webhooks/ts', express.raw({ type: 'application/json' }));
 
 function verifySignature(rawBody, timestamp, signature) {
@@ -50,7 +49,6 @@ app.post('/webhooks/ts', (req, res) => {
 
   const event = JSON.parse(rawBody);
 
-  // Handle events
   switch (event.event) {
     case 'tournament.completed':
       console.log('Tournament completed:', event.data.tournamentId, 'Winner:', event.data.winnerId);
@@ -72,7 +70,6 @@ app.post('/webhooks/ts', (req, res) => {
       console.log('Unhandled event:', event.event);
   }
 
-  // Always return 200 quickly — process async if needed
   res.sendStatus(200);
 });
 

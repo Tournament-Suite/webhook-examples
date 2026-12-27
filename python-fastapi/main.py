@@ -25,7 +25,6 @@ async def handle_webhook(
 ):
     raw_body = await request.body()
 
-    # Replay protection
     age = int(time.time()) - int(x_ts_timestamp)
     if age > 300 or age < -30:
         raise HTTPException(status_code=400, detail="Timestamp out of range")

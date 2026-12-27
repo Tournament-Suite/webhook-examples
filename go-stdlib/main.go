@@ -90,7 +90,7 @@ func webhookHandler(w http.ResponseWriter, r *http.Request) {
 	}
 
 	w.WriteHeader(http.StatusOK)
-	_ = strings.NewReader("") // suppress unused import
+	_ = strings.NewReader("")
 }
 
 func main() {

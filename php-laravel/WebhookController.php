@@ -67,7 +67,6 @@ class TournamentSuiteWebhookController extends Controller
             'tournamentId' => $data['tournamentId'] ?? null,
             'winner'       => $data['winnerId'] ?? null,
         ]);
-        // e.g. dispatch a job, update your database
     }
 
     private function handleMatchCompleted(array $data): void

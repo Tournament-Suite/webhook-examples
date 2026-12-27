@@ -1,4 +1,3 @@
-// app/api/webhooks/ts/route.ts
 import { NextRequest, NextResponse } from 'next/server';
 import crypto from 'crypto';
 
@@ -26,7 +25,6 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: 'Missing headers' }, { status: 400 });
   }
 
-  // Replay protection — reject events older than 5 minutes
   const age = Math.floor(Date.now() / 1000) - parseInt(timestamp, 10);
   if (age > 300 || age < -30) {
     return NextResponse.json({ error: 'Timestamp out of range' }, { status: 400 });
@@ -40,7 +38,6 @@ export async function POST(req: NextRequest) {
 
   const event = JSON.parse(rawBody);
 
-  // Process the event — run async work outside the request lifecycle if needed
   switch (event.event) {
     case 'tournament.completed':
       await handleTournamentCompleted(event.data);
@@ -58,7 +55,6 @@ export async function POST(req: NextRequest) {
 
 async function handleTournamentCompleted(data: { tournamentId: string; winnerId: string | null }) {
   console.log('Tournament completed:', data.tournamentId, 'Winner:', data.winnerId);
-  // e.g. update your database, send notifications
 }
 
 async function handleMatchCompleted(data: { matchId: string; winnerId: string | null }) {
